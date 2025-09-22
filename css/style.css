@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: black;
+}
+
+.container {
+    position: relative;
+    max-width: 300px;
+    width: 100%;
+    border-radius: 12px;
+    padding: 15px 20px 20px;
+    background: #111; /* calculator body */
+    box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.display {
+    height: 80px;
+    width: 100%;
+    margin-bottom: 15px;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    text-align: right;
+    font-size: 28px;
+    font-weight: bold;
+    color: #00ccff;
+    padding: 10px;
+    background: #222;
+    box-shadow: inset 0 0 10px #0033ff;
+}
+
+.button {
+    display: grid;
+    grid-gap: 12px;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.button button {
+    padding: 15px;
+    border-radius: 8px;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+    background: #0055cc; /* default blue */
+    color: white;
+    box-shadow: 0 0 10px #0040aa;
+}
+
+/* Blue number buttons */
+.button button:hover {
+    background: #0077ff;
+    box-shadow: 0 0 20px #3399ff, 0 0 40px #3399ff;
+}
+
+/* Red operator buttons */
+.operator {
+    background: #cc0000;
+    box-shadow: 0 0 10px #990000;
+}
+.operator:hover {
+    background: #ff1a1a;
+    box-shadow: 0 0 20px #ff3333, 0 0 40px #ff3333;
+}
+
+/* AC/DEL gray with red glow */
+.action {
+    background: #333;
+    color: #ff5555;
+    box-shadow: 0 0 10px #660000;
+}
+.action:hover {
+    background: #555;
+    box-shadow: 0 0 20px #ff4444, 0 0 40px #ff4444;
+}
+
+/* Equals button bright red with strong glow */
+.equal {
+    background: #e60000;
+    color: #fff;
+    font-weight: bold;
+    box-shadow: 0 0 15px #ff0000;
+}
+.equal:hover {
+    background: #ff1a1a;
+    box-shadow: 0 0 25px #ff0000, 0 0 50px #ff3333;
+}
